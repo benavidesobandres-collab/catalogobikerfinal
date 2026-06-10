@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Honda CBR600RR",
+    "type": "Deportiva",
+    "cc": 599,
+    "speed": 250,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtF8IpA8TH0D0waCFJEZzSuLHGi8YtaOkAIA&s"
+  },
+  {
+    "id": 2,
+    "name": "Yamaha YZF-R1",
+    "type": "Deportiva",
+    "cc": 998,
+    "speed": 299,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNlP1r8I2UccD2cbIPuZq-C2FFEO1mYMPO5g&s"
+  },
+  {
+    "id": 3,
+    "name": "Kawasaki Ninja ZX-10R",
+    "type": "Deportiva",
+    "cc": 998,
+    "speed": 299,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWIeXvWyRoS7J5n_Jy8OLTRZ8VBUwDcWCyOg&s"
+  },
+  {
+    "id": 4,
+    "name": "Ducati Panigale V4",
+    "type": "Supersport",
+    "cc": 1103,
+    "speed": 305,
+    "img": "https://www.ducaticolombia.co/wp-content/uploads/2022/09/Panigale-V4-768x475-2.png"
+  },
+  {
+    "id": 5,
+    "name": "BMW S1000RR",
+    "type": "Supersport",
+    "cc": 999,
+    "speed": 306,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqXn1Vc5BNKJrSvLW-ouDCvOepMjGuKJlOAA&s"
+  },
+  {
+    "id": 6,
+    "name": "Harley-Davidson Fat Boy",
+    "type": "Cruiser",
+    "cc": 1868,
+    "speed": 180,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ1sZrPfyjztNIW_ApQlTuPwN0ieiNa5JZqg&s"
+  },
+  {
+    "id": 7,
+    "name": "Yamaha MT-07",
+    "type": "Naked",
+    "cc": 689,
+    "speed": 200,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ69mU6HYpYI79YwtJHHdihgsX_JxHf1Q9emA&s"
+  },
+  {
+    "id": 8,
+    "name": "KTM Duke 390",
+    "type": "Naked",
+    "cc": 373,
+    "speed": 167,
+    "img": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_DET_390-Duke-power-torque_%23SALL_%23AEPI_%23V1.jpg"
+  }
+]

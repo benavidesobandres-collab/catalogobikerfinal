@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Catálogo Biker | Dashboard</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/dashboard.css" />
+    <link rel="stylesheet" href="./css/login.css" />
+  </head>
+  <body> 
+    <nav class="navbar-moto">
+      <a class="logo" href="index.html">Catálogo<span>Biker</span></a>
+      <div class="d-flex align-items-center gap-3">
+        <span id="user-display" class="user-name"></span>
+        <button id="btn-logout" class="btn-logout">SALIR</button>
+        <button id="btn-abrir-favs" class="btn-favs">
+          Favoritos ❤️
+        </button>
+      </div>
+    </nav>
+
+    <div class="container controles">
+      <div id="caja-sugerencia" class="d-none"></div>
+
+      <div class="row g-3">
+        <div class="col-md-8">
+          <input
+            type="text"
+            id="input-busqueda"
+            class="form-control input-busqueda"
+            placeholder="Buscar moto por nombre..."
+          />
+        </div>
+        <div class="col-md-4">
+          <select id="select-orden" class="form-select select-orden">
+            <option value="none">Ordenar por...</option>
+            <option value="cc">Más potente (CC)</option>
+            <option value="speed">Más veloz (km/h)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="container pb-5">
+      <div id="contenedor-motos" class="row g-4"></div>
+    </div>
+
+    <div id="overlay" class="overlay"></div>
+
+    <div id="sidebar" class="barra-lateral">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <span class="sidebar-title">Favoritos</span>
+        <button id="btn-cerrar-favs" class="btn-cerrar">&times;</button>
+      </div>
+      <div id="lista-favoritos"></div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
